@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/yosh1o0/moms-most-repeated-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 [![reward](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/yosh1o0/moms-most-repeated-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 
-One program, one line: it writes the sentence every mom has repeated ten thousand times — the lights, the street, and the threat that arrives on the fourth telling — to /output/entry.txt.
+A one-line entry capturing the warning every mom has delivered about leaving the lights on. Running the script writes that single sentence to `entry.txt` in the output directory.
 
 ## Run it
 
